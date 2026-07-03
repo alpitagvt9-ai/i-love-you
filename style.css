@@ -1,0 +1,187 @@
+/* ===== Reset ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    background:#000;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+/* Canvas */
+
+#bg{
+    position:fixed;
+    inset:0;
+    width:100%;
+    height:100%;
+    z-index:0;
+}
+
+/* World */
+
+#world{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    z-index:5;
+}
+
+/* Moving Text */
+
+.love{
+
+    position:absolute;
+
+    font-size:22px;
+    font-weight:bold;
+
+    cursor:pointer;
+    user-select:none;
+
+    transition:
+    transform .25s,
+    color .25s;
+
+    text-shadow:
+    0 0 5px currentColor,
+    0 0 12px currentColor,
+    0 0 25px currentColor,
+    0 0 45px currentColor;
+
+}
+
+.love:hover{
+
+transform:scale(1.15);
+
+}
+
+/* Burst Hearts */
+
+.heart{
+
+position:absolute;
+
+font-size
+/* ========= Random Neon Colors ========= */
+
+.c1{
+    color:#ff0080;
+}
+
+.c2{
+    color:#00ffff;
+}
+
+.c3{
+    color:#39ff14;
+}
+
+.c4{
+    color:#ffea00;
+}
+
+.c5{
+    color:#8a2be2;
+}
+
+.c6{
+    color:#ff4500;
+}
+
+.c7{
+    color:#00ff99;
+}
+
+.c8{
+    color:#ff66ff;
+}
+
+/* Floating Effect */
+
+@keyframes floating{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-8px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+.love{
+
+animation:floating 2.5s ease-in-out infinite;
+
+}
+
+/* Glow Pulse */
+
+@keyframes pulse{
+
+0%{
+
+filter:brightness(.8);
+
+}
+
+50%{
+
+filter:brightness(1.7);
+
+}
+
+100%{
+
+filter:brightness(.8);
+
+}
+
+}
+
+.love{
+
+animation:
+floating 2.5s ease-in-out infinite,
+pulse 1.8s ease-in-out infinite;
+
+}
+
+/* Mobile */
+
+@media(max-width:700px){
+
+.love{
+
+font-size:18px;
+
+}
+
+.heart{
+
+font-size:18px;
+
+}
+
+}
+
+/* Hide Selection */
+
+::selection{
+
+background:transparent;
+
+}
